@@ -90,32 +90,20 @@ I’m passionate about technology, problem-solving, and building meaningful proj
 
 ### 📊 Statistics
 
-<div align="center">
-  <img
-    height=165
-    align="center"
-    alt="GitHub Stats"
-    src="https://github-readme-stats.vercel.app/api/?username=analuisaleal&show_icons=true&count_private=true&rank_icon=github&theme=synthwave&font=Iosevka"
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=analuisaleal&show_icons=true&theme=synthwave&include_all_commits=true" 
   />
-  <img
-    height=165
-    align="center"
-    alt="Top Language"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=analuisaleal&layout=compact&font=Iosevka&langs_count=16&theme=synthwave"
+
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=analuisaleal&theme=synthwave&layout=compact&custom_title=Technologies&langs_count=9" 
   />
-  <br>
-  <br>
-  <img
-    align="center"
-    alt="Top Language"
-    src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=analuisaleal&theme=synthwave"
-  />
-  <br>
-  <br>
-  <img
-    height=154
-    align="center"
-    alt="Top Language"
-    src="https://github-readme-streak-stats.herokuapp.com?user=analuisaleal&theme=synthwave&card_width=885"
-  />
-  </div>
+
+</p>
